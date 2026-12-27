@@ -1,0 +1,17 @@
+{
+  "name": "madops",
+  "owner": {
+    "name": "Hachly",
+    "email": "hello@madops.ai"
+  },
+  "metadata": {
+    "description": "madOps for local businesses and marketing agencies."
+  },
+  "plugins": [
+    {
+      "name": "madops",
+      "source": "./plugins/madops",
+      "description": "Win local business clients and keep them with madOps. Set up their booking pages, follow-ups, review requests, websites, Facebook ads and AI receptionist, all under your own brand. Made for agencies and people working solo."
+    }
+  ]
+}

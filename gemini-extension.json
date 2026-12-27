@@ -1,0 +1,13 @@
+{
+  "name": "madops",
+  "version": "1.2.0",
+  "description": "Win local business clients and keep them with madOps. Set up their booking pages, follow-ups, review requests, websites, Facebook ads and AI receptionist, all under your own brand. Made for agencies and people working solo.",
+  "mcpServers": {
+    "madops": {
+      "httpUrl": "https://mcp.madops.ai",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

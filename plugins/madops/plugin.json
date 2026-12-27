@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "madops",
+  "version": "1.2.0",
+  "description": "Win local business clients and keep them with madOps. Set up their booking pages, follow-ups, review requests, websites, Facebook ads and AI receptionist, all under your own brand. Made for agencies and people working solo.",
+  "author": {
+    "name": "Hachly",
+    "email": "hello@madops.ai",
+    "url": "https://madops.ai"
+  },
+  "homepage": "https://madops.ai",
+  "repository": "https://github.com/hachly/madops-plugin",
+  "license": "MIT",
+  "keywords": [
+    "madops",
+    "local business",
+    "small business",
+    "marketing agency",
+    "white label",
+    "crm",
+    "lead generation",
+    "appointments",
+    "funnels",
+    "facebook ads",
+    "google ads",
+    "ai receptionist"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "madops": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
